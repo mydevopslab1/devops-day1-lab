@@ -1,2 +1,5 @@
 # devops-day1-lab
-## Teste
+## Release checklist
+- Review
+- Test
+- Approve
